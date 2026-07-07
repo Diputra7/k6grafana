@@ -22,8 +22,8 @@ k6-project/
     ├── 03-load-test.js
     ├── 04-stress-test.js
     ├── 05-spike-test.js
-    ├── 06-negative-test.js   <-- sengaja gagal (contoh defect)
-    └── 07-fixed-test.js      <-- versi setelah diperbaiki
+    ├── 06-negative-test.js  
+    └── 07-fixed-test.js     
 ```
 
 ## Cara Menjalankan
